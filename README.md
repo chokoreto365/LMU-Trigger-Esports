@@ -4,6 +4,8 @@
 
 **用手柄扳机感受刹车和给油时的轮胎状态。** 一款为 Le Mans Ultimate 玩家制作的免费 Windows 工具。
 
+> **车型适配说明：** 目前仅单独适配Hyper与gt3车型，并通过实车测试50+小时优化，其他车型暂不保证实际体验。
+
 **[下载 Windows x64 单文件版](https://github.com/chokoreto365/LMU-Trigger-Esports/releases/download/v1.0.9/LMU-Trigger-Esports-v1.0.9-win-x64.exe)** · [所有版本](https://github.com/chokoreto365/LMU-Trigger-Esports/releases) · [完整 LMU 手柄工具箱](https://github.com/chokoreto365/LMU-Gamepad-Toolbox) · [☕ 支持作者](#支持作者)
 
 <img src="zh.png" width="510" alt="中文主界面（模拟数据）">
