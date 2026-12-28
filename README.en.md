@@ -4,7 +4,7 @@
 
 Feel braking and traction through your controller triggers in Le Mans Ultimate. Free to use, with a Chinese and English interface.
 
-**[Download for Windows x64](https://github.com/chokoreto365/LMU-Trigger-Esports/releases/download/v1.0.7/LMU-Trigger-Esports-v1.0.7-win-x64.exe)** · [All releases](https://github.com/chokoreto365/LMU-Trigger-Esports/releases) · [☕ Buy me a coffee](#support)
+**[Download for Windows x64](https://github.com/chokoreto365/LMU-Trigger-Esports/releases/download/v1.0.8/LMU-Trigger-Esports-v1.0.8-win-x64.exe)** · [All releases](https://github.com/chokoreto365/LMU-Trigger-Esports/releases) · [☕ Buy me a coffee](#support)
 
 <img src="en.png" width="510" alt="English interface with simulated data">
 
@@ -12,7 +12,7 @@ Feel braking and traction through your controller triggers in Le Mans Ultimate. 
 
 ## Quick start
 
-1. Download the **EXE** under **Releases → Assets**. Run it from a writable folder. No separate app DLL is required. Settings are saved next to the EXE. Click **EN** to switch languages.
+1. Download the **EXE** under **Releases → Assets**. Run it from a writable folder. No separate app DLL or GameInput runtime installation is required. Settings are saved next to the EXE. Click **EN** to switch languages.
 2. Select your physical controller. Disable the game's built-in **controller vibration** to avoid overlapping effects. ABS and TC can stay on.
 3. To test, leave the track and turn off live output. Hold the corresponding trigger, then click a test button. Release to stop.
 4. Start live output and drive. Use **Stop Now**, Esc in the app, or the registered global stop shortcut (default Ctrl+Shift+F8).
@@ -24,7 +24,7 @@ Adjust each pedal separately, choose Smooth Wave or Hold Peak, swap trigger outp
 ## Compatibility
 
 - Windows x64 · .NET Framework 4.8
-- Xbox / GameInput: requires trigger-rumble hardware and the GameInput runtime.
+- Xbox / GameInput: requires trigger-rumble hardware; the Microsoft GameInput runtime is bundled and extracted on first use to `%LOCALAPPDATA%\LMUTriggerEsports\runtime` when missing from the system, so no separate installation is required.
 - Standard PS5 DualSense: USB only, with stepped adaptive trigger effects.
 - Flydigi Vader 5 Pro: USB or 2.4 GHz, one connection at a time. Peak output only.
 
