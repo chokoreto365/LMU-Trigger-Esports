@@ -4,7 +4,7 @@
 
 **用手柄扳机感受刹车和给油时的轮胎状态。** 一款为 Le Mans Ultimate 玩家制作的免费 Windows 工具。
 
-**[下载 Windows x64 单文件版](https://github.com/chokoreto365/LMU-Trigger-Esports/releases/download/v1.0.7/LMU-Trigger-Esports-v1.0.7-win-x64.exe)** · [所有版本](https://github.com/chokoreto365/LMU-Trigger-Esports/releases) · [☕ 支持作者](#支持作者)
+**[下载 Windows x64 单文件版](https://github.com/chokoreto365/LMU-Trigger-Esports/releases/download/v1.0.8/LMU-Trigger-Esports-v1.0.8-win-x64.exe)** · [所有版本](https://github.com/chokoreto365/LMU-Trigger-Esports/releases) · [☕ 支持作者](#支持作者)
 
 <img src="zh.png" width="510" alt="中文主界面（模拟数据）">
 
@@ -12,7 +12,7 @@
 
 ## 快速上手
 
-1. 在 **Releases → Assets** 下载 EXE，放在可写文件夹中运行。无需额外下载工具 DLL。首次保存后程序会在同目录生成设置文件。
+1. 在 **Releases → Assets** 下载 EXE，放在可写文件夹中运行。无需额外下载工具 DLL，也无需单独安装 GameInput 运行库。首次保存后程序会在同目录生成设置文件。
 2. 连接手柄，确认选中正确的震动输出设备。建议关闭游戏自带的手柄震动，避免反馈叠加。不必关闭 ABS 或 TC。
 3. 在未进入驾驶且实时输出关闭时，按住相应的实体扳机，再点击轻震、重震或对比测试。松开即停。
 4. 点击 **开启实时输出**，进入赛道。紧急停振可点 **立即停振**、在窗口中按 Esc，或在注册成功后使用全局快捷键（默认 Ctrl+Shift+F8）。
@@ -27,7 +27,7 @@
 ## 兼容性
 
 - Windows x64 · .NET Framework 4.8
-- Xbox / GameInput：需要支持扳机马达的设备和系统 GameInput 运行库。
+- Xbox / GameInput：需要支持扳机马达的设备；已内置微软 GameInput 运行库，系统未安装时会在首次使用时自动释放到 `%LOCALAPPDATA%\LMUTriggerEsports\runtime`，无需单独安装。
 - 标准版 PS5 DualSense：仅限 USB 有线，使用自适应扳机分档。
 - 飞智黑武士 5 Pro：USB 或 2.4 GHz，二选一，仅支持固定峰值。
 
