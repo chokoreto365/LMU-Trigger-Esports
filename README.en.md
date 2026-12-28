@@ -4,7 +4,7 @@
 
 Feel braking and traction through your controller triggers in Le Mans Ultimate. Free to use, with a Chinese and English interface.
 
-**[Download for Windows x64](https://github.com/chokoreto365/LMU-Trigger-Esports/releases/download/v1.0.8/LMU-Trigger-Esports-v1.0.8-win-x64.exe)** · [All releases](https://github.com/chokoreto365/LMU-Trigger-Esports/releases) · [☕ Buy me a coffee](#support)
+**[Download for Windows x64](https://github.com/chokoreto365/LMU-Trigger-Esports/releases/download/v1.0.9/LMU-Trigger-Esports-v1.0.9-win-x64.exe)** · [All releases](https://github.com/chokoreto365/LMU-Trigger-Esports/releases) · [Full LMU Gamepad Toolbox](https://github.com/chokoreto365/LMU-Gamepad-Toolbox) · [☕ Buy me a coffee](#support)
 
 <img src="en.png" width="510" alt="English interface with simulated data">
 
@@ -12,7 +12,7 @@ Feel braking and traction through your controller triggers in Le Mans Ultimate. 
 
 ## Quick start
 
-1. Download the **EXE** under **Releases → Assets**. Run it from a writable folder. No separate app DLL or GameInput runtime installation is required. Settings are saved next to the EXE. Click **EN** to switch languages.
+1. Download the **EXE** under **Releases → Assets**. Run it from a writable folder. No separate app DLL or GameInput runtime installation is required. Settings are saved next to the EXE. Click **EN** to switch languages. If Windows SmartScreen appears on first launch, choose **More info → Run anyway**.
 2. Select your physical controller. Disable the game's built-in **controller vibration** to avoid overlapping effects. ABS and TC can stay on.
 3. To test, leave the track and turn off live output. Hold the corresponding trigger, then click a test button. Release to stop.
 4. Start live output and drive. Use **Stop Now**, Esc in the app, or the registered global stop shortcut (default Ctrl+Shift+F8).
@@ -20,6 +20,13 @@ Feel braking and traction through your controller triggers in Le Mans Ultimate. 
 **Brake (LT)** cues warn of increasing slip and possible lock-up or instability. **Throttle (RT)** cues warn of rear wheelspin or sliding. Stronger cues suggest easing off the corresponding pedal. These are risk indicators, not direct grip measurements. Sudden grip loss can jump straight to a strong cue. Braking takes priority when both pedals are pressed.
 
 Adjust each pedal separately, choose Smooth Wave or Hold Peak, swap trigger outputs without remapping game inputs, or display target peaks in an overlay. GT3 drivers can limit light brake cues to trail braking and toggle light cues independently.
+
+## Interface & updates
+
+- Refreshed to match the **LMU Gamepad Toolbox** liquid-glass style: rounded outer frame, resizable bottom-right corner, segmented waveform buttons and consistent line icons.
+- Click any value capsule to type a number directly; press Enter or click empty space in the app to save, or Esc to cancel. Hover over a question-mark icon to see its tooltip.
+- **Check Updates** in the bottom-left queries the latest GitHub release and offers a download-page button when a new version is available.
+- **Get Full LMU Toolbox** in the bottom-left opens the toolbox repository, which includes extra tools such as steering correction and roof camera.
 
 ## Compatibility
 
