@@ -4,7 +4,7 @@
 
 **用手柄扳机感受刹车和给油时的轮胎状态。** 一款为 Le Mans Ultimate 玩家制作的免费 Windows 工具。
 
-**[下载 Windows x64 单文件版](https://github.com/chokoreto365/LMU-Trigger-Esports/releases/download/v1.0.8/LMU-Trigger-Esports-v1.0.8-win-x64.exe)** · [所有版本](https://github.com/chokoreto365/LMU-Trigger-Esports/releases) · [☕ 支持作者](#支持作者)
+**[下载 Windows x64 单文件版](https://github.com/chokoreto365/LMU-Trigger-Esports/releases/download/v1.0.9/LMU-Trigger-Esports-v1.0.9-win-x64.exe)** · [所有版本](https://github.com/chokoreto365/LMU-Trigger-Esports/releases) · [完整 LMU 手柄工具箱](https://github.com/chokoreto365/LMU-Gamepad-Toolbox) · [☕ 支持作者](#支持作者)
 
 <img src="zh.png" width="510" alt="中文主界面（模拟数据）">
 
@@ -12,7 +12,7 @@
 
 ## 快速上手
 
-1. 在 **Releases → Assets** 下载 EXE，放在可写文件夹中运行。无需额外下载工具 DLL，也无需单独安装 GameInput 运行库。首次保存后程序会在同目录生成设置文件。
+1. 在 **Releases → Assets** 下载 EXE，放在可写文件夹中运行。无需额外下载工具 DLL，也无需单独安装 GameInput 运行库。首次保存后程序会在同目录生成设置文件。若首次运行出现 Windows SmartScreen 提示，请点击 **更多信息 → 仍要运行**。
 2. 连接手柄，确认选中正确的震动输出设备。建议关闭游戏自带的手柄震动，避免反馈叠加。不必关闭 ABS 或 TC。
 3. 在未进入驾驶且实时输出关闭时，按住相应的实体扳机，再点击轻震、重震或对比测试。松开即停。
 4. 点击 **开启实时输出**，进入赛道。紧急停振可点 **立即停振**、在窗口中按 Esc，或在注册成功后使用全局快捷键（默认 Ctrl+Shift+F8）。
@@ -23,6 +23,13 @@
 - **油门（默认 RT）**：轻震增强提示后轮接近驱动极限；重震时留意空转或侧滑，考虑收油。
 - 震动是风险提示，不是精确的剩余抓地力读数。急剧失稳时可能没有明显的轻震过程。油刹同时踩下时优先刹车。
 - 刹车和油门强度分别可调。支持圆滑波、持续峰值、LT/RT 峰值浮窗、交换左右震动。交换时强度跟随功能，不改变游戏按键。GT3 可选仅循迹刹车轻震，或分别关闭油门和刹车轻震。
+
+## 界面与更新
+
+- 界面已按 **LMU 手柄工具箱** 同款液态玻璃风格统一：圆角外框、可拖动右下角缩放、分段式波形选择、统一线性图标。
+- 数值胶囊可直接点击输入数字，按回车或点击工具空白处保存，Esc 取消；所有问号图标鼠标移上去即可显示说明。
+- 左下角 **检查更新** 会查询 GitHub 最新发布版本，有新版本时弹窗可直接打开下载页。
+- 左下角 **获取完整LMU手柄工具箱** 会打开工具箱主页，可获取含转向修正、车顶视角等功能的完整工具箱。
 
 ## 兼容性
 
