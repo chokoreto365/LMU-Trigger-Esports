@@ -6,6 +6,8 @@ Feel braking and traction through your controller triggers in Le Mans Ultimate. 
 
 > **Car class note:** Currently only Hyper and GT3 cars are individually tuned and optimized through 50+ hours of real-car testing; actual experience on other car classes is not guaranteed.
 
+> **V1.0.11 fixes missing light trigger vibrations.** Previously, strong vibrations could still be felt in game while light vibrations disappeared.
+
 **[Download for Windows x64](https://github.com/chokoreto365/LMU-Trigger-Esports/releases/download/v1.0.11/LMU-Trigger-Esports-v1.0.11-win-x64.exe)** · [All releases](https://github.com/chokoreto365/LMU-Trigger-Esports/releases) · [Full LMU Gamepad Toolbox](https://github.com/chokoreto365/LMU-Gamepad-Toolbox) · [☕ Buy me a coffee](#support)
 
 <img src="en-v1.0.11.png" width="100%" alt="English interface with simulated data">

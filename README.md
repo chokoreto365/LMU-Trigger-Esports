@@ -6,6 +6,8 @@
 
 > **车型适配说明：** 目前仅单独适配Hyper与gt3车型，并通过实车测试50+小时优化，其他车型暂不保证实际体验。
 
+> **V1.0.11 重要修复：已修复扳机轻震丢失问题。** 此前在游戏中可能出现只有重震、没有轻震的情况。
+
 **[下载 Windows x64 单文件版](https://github.com/chokoreto365/LMU-Trigger-Esports/releases/download/v1.0.11/LMU-Trigger-Esports-v1.0.11-win-x64.exe)** · [所有版本](https://github.com/chokoreto365/LMU-Trigger-Esports/releases) · [完整 LMU 手柄工具箱](https://github.com/chokoreto365/LMU-Gamepad-Toolbox) · [☕ 支持作者](#支持作者)
 
 <img src="zh-v1.0.11.png" width="100%" alt="中文主界面（模拟数据）">
